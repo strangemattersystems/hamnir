@@ -3,8 +3,8 @@ module github.com/strangemattersystems/hamnir
 go 1.27.1
 
 require (
-	github.com/coreos/go-oidc/v3 v3.21.0
-	github.com/go-jose/go-jose/v4 v4.1.5
+	github.com/coreos/go-oidc/v3 v3.22.0
+	github.com/go-jose/go-jose/v4 v4.1.8
 	github.com/goccy/go-yaml v1.19.2
 	github.com/urfave/cli/v3 v3.11.0
 	github.com/zitadel/oidc/v3 v3.49.6
